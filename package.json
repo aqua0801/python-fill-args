@@ -1,0 +1,37 @@
+{
+  "name": "python-fill-args",
+  "displayName": "Python Fill Args",
+  "description": "Expand function call with named argument placeholders",
+  "version": "0.0.1",
+  "publisher": "Aqua0801",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aqua0801/python-fill-args"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "python-fill-args.fill",
+        "title": "Python: Fill Function Arguments"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "python-fill-args.fill",
+        "key": "alt+enter",
+        "when": "editorTextFocus && editorLangId == python"
+      }
+    ]
+  }
+}
